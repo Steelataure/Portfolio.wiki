@@ -1,13 +1,9 @@
 # ePortfolio
 
 
-## Accéder à la page (facile)
+## Accéder à la page
 
-Il suffit de : 
-* télécharger l'ensemble des fichiers
-* d'extraire les fichiers
-* lancer **`index.html`**
-
+Cliquer [ici](eportfolio-alexandre.netlify.app/) pour accèder à mon ePortfolio
 
 ## Voici un petit aperçu d'une partie de la page
 
