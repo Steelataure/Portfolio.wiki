@@ -1,10 +1,36 @@
+
 # ePortfolio
 
 
 ## Accéder à la page
 
-Cliquer [ici](eportfolio-alexandre.netlify.app/) pour accèder à mon ePortfolio
+Il suffit tout simplement d'aller sur le site de mon ePortfolio  
+https://eportfolio-alexandre.netlify.app/ 
 
-## Voici un petit aperçu d'une partie de la page
 
-![Aperçu](https://zupimages.net/up/21/33/k6yy.png)
+OU vous pouvez aussi :
+* télécharger l'ensemble des fichiers
+* d'extraire les fichiers
+* lancer **`index.html`**
+
+***
+
+##  Description du projet 
+
+J'ai crée ce site web afin d'y afficher une partie de mes projets et de mes compétences  
+
+Utilisation d'un hébergeur gratuit, **Netlify**, renouvelant le site à chaque changement depuis github
+
+***
+
+
+##  Aperçu de la page
+
+![Aperçu](https://github.com/Steelataure/ePortfolio/blob/master/pagevideo.gif)
+
+
+***
+
+## Auteur
+
+* **Alexandre Buisset** alias **Steel**
